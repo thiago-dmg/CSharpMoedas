@@ -1,0 +1,50 @@
+# Build results
+bin/
+obj/
+out/
+[Bb]uild/
+[Ll]ogs/
+
+# Visual Studio / VSCode
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET / IIS
+appsettings.Development.json
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Coverage
+coverage/
+coverage*.json
+.coverage
